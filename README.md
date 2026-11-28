@@ -37,6 +37,10 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+<img src="images/index.png" width="837" alt="Index page with a heading and three tutorial and documentation links">
+
+The screenshot shows the index page served by the development server, which contains only static sample content.
+
 ### Production Build
 
 ```sh
