@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="React Small Apps: Small, focused React Router apps that show clear patterns and best practices" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="React Small Apps: A React Router starter project meant to hold small apps" width="880"></p>
 
-<p align="center"><strong>Small, focused React Router apps that show clear patterns and best practices</strong></p>
+<p align="center"><strong>A React Router starter project meant to hold small apps</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/react-small-apps/stargazers"><img src="https://img.shields.io/github/stars/conao3/react-small-apps?style=flat" alt="GitHub stars"></a></p>
 
