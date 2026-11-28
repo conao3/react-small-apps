@@ -1,4 +1,12 @@
-# React Small Apps
+<p align="center"><img src="docs/assets/banner.png" alt="React Small Apps: Small, focused React Router apps that show clear patterns and best practices" width="880"></p>
+
+<p align="center"><strong>Small, focused React Router apps that show clear patterns and best practices</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/react-small-apps/stargazers"><img src="https://img.shields.io/github/stars/conao3/react-small-apps?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#getting-started">Getting Started</a> | <a href="#deployment">Deployment</a> | <a href="#project-structure">Project Structure</a> | <a href="#license">License</a></p>
+
+<h1>React Small Apps</h1>
 
 A collection of small React applications built with [React Router](https://reactrouter.com), a full-stack web framework that leverages React for building fast, modern web experiences.
 
