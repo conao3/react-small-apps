@@ -16,7 +16,7 @@ This project demonstrates React Router patterns and React best practices through
 
 ## Tech Stack
 
-- **Framework:** React Router 7
+- **Framework:** React Router 8
 - **UI Library:** React 19
 - **Language:** TypeScript
 - **Deployment:** Vercel
@@ -27,7 +27,7 @@ This project demonstrates React Router patterns and React best practices through
 ### Prerequisites
 
 - Node.js 24 or higher
-- pnpm 12.9.0
+- pnpm 12.21.0
 
 ### Installation
 
@@ -43,7 +43,7 @@ Start the development server:
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 <img src="images/index.png" width="837" alt="Index page with a heading and three tutorial and documentation links">
 
