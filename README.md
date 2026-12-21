@@ -27,7 +27,7 @@ This project demonstrates React Router patterns and React best practices through
 ### Prerequisites
 
 - Node.js 24 or higher
-- pnpm 12.21.0
+- pnpm 12.9.0
 
 ### Installation
 

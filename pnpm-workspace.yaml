@@ -2,6 +2,7 @@ allowBuilds:
   esbuild: true
   unrs-resolver: true
 overrides:
+  file-entry-cache@6>flat-cache: 4.0.1
   "@fastify/busboy": 3.2.2
   ajv: 8.18.0
   cookie: 1.1.1
